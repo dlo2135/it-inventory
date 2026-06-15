@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Polaris Mold Fabrication Corporation - Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<script>
+if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+
+<h1>Polaris Mold Fabrication Corporation</h1>
+<p class="page-subtitle">IT Inventory Dashboard</p>
+
+<div class="container">
+
+    <div class="top-actions">
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <div class="card">
+        <h2>Overview</h2>
+        <p id="totalDepartments">Departments: 0</p>
+        <p id="totalPCs">Total PCs: 0</p>
+        <p id="totalPrinters">Total Printers: 0</p>
+    </div>
+
+    <div class="card">
+        <h3>Add Department</h3>
+        <input id="deptName" placeholder="Department Name">
+        <button onclick="addDepartment()">Add Department</button>
+    </div>
+
+    <div class="card">
+        <h3>Departments</h3>
+        <div id="deptList"></div>
+    </div>
+
+    <div class="card">
+        <h3>Device Details</h3>
+        <div id="devicePanel"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="department.js"></script>
+
+</body>
+</html>

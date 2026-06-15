@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Polaris Mold Fabrication Corporation - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-box">
+    <div class="brand-mark">
+        <span>Polaris</span>
+        <small>Mold Fabrication Corporation</small>
+    </div>
+    <h2>IT Inventory Login</h2>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+
+    <p id="error"></p>
+</div>
+
+<script>
+function login() {
+    const password = document.getElementById("password").value;
+    const correctPassword = "admin123";
+
+    if (password === correctPassword) {
+        localStorage.setItem("loggedIn", "true");
+        window.location.href = "index.html";
+    } else {
+        document.getElementById("error").innerText = "Wrong password!";
+    }
+}
+</script>
+
+</body>
+</html>

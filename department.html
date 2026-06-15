@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Polaris Mold Fabrication Corporation - Department</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<script>
+if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+
+<div class="container">
+
+    <div class="page-header">
+        <h1>Polaris Mold Fabrication Corporation</h1>
+        <p class="page-subtitle">Department Inventory</p>
+    </div>
+
+    <div class="toolbar">
+        <button class="secondary" onclick="goBack()">← Back</button>
+        <div class="dept-card card">
+            <h1 id="deptTitle"></h1>
+        </div>
+    </div>
+
+    <div class="card card-grid">
+        <div class="section-block">
+            <h3>Add PC</h3>
+            <input id="pcInput" placeholder="PC Name">
+            <button onclick="addPC()">Add PC</button>
+        </div>
+
+        <div class="section-block">
+            <h3>Add Printer</h3>
+            <input id="printerInput" placeholder="Printer Name">
+            <button onclick="addPrinter()">Add Printer</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Devices</h3>
+        <div id="deviceList" class="device-grid"></div>
+    </div>
+
+    <div class="card">
+        <h3>Device Details</h3>
+        <div id="devicePanel"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="department.js"></script>
+
+</body>
+</html>
